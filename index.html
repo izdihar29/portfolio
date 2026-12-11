@@ -128,9 +128,11 @@
   .hero h1 .l { display: inline-block; transition: transform .6s var(--ease-smooth); }
   .hero h1:hover .l { transform: translateY(-3px); }
   .hero h1 .i-letter { position: relative; }
-  .hero h1 .dot { position: absolute; left: 8%; top: -.2em; width: .09em; height: .09em; transform: translateX(-50%); display: block; }
+  .hero h1 .dot { position: absolute; left: 8%; top: .25em; width: .09em; height: .09em; transform: translateX(-50%); display: block; }
   .hero h1 .dot::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 100%; border-radius: 50%; background: currentColor; transition: opacity .3s var(--ease); }
   .trail-flake { position: fixed; border-radius: 50%; background: var(--ink); opacity: 0; pointer-events: none; z-index: 50; animation: trail-fall 3s linear forwards; }
+  .trail-star { background: none; }
+  .trail-star svg { width: 100%; height: 100%; display: block; fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
   @keyframes trail-fall {
     0% { opacity: 0; transform: translateY(0); }
     12% { opacity: .45; }
@@ -206,7 +208,7 @@
     <div>
       <p class="eyebrow reveal" style="margin-bottom:22px">Architecture &middot; London</p>
       <div>
-        <h1 class="reveal d1"><span class="l">I</span><span class="l">z</span><span class="l">d</span><span class="l i-letter">ı<span class="dot"><svg class="snow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 12.00L12.00 1.50M12.00 7.80L9.88 5.68M9.88 5.68L8.70 5.47M9.88 5.68L9.67 4.50M12.00 7.80L14.12 5.68M14.12 5.68L14.33 4.50M14.12 5.68L15.30 5.47M12.00 5.00L10.30 3.30M10.30 3.30L9.12 3.09M10.30 3.30L10.09 2.12M12.00 5.00L13.70 3.30M13.70 3.30L13.91 2.12M13.70 3.30L14.88 3.09M12.00 1.50L12.80 2.89M12.00 1.50L11.20 2.89M12.00 12.00L21.09 6.75M15.64 9.90L16.41 7.00M16.41 7.00L16.00 5.87M16.41 7.00L17.33 6.23M15.64 9.90L18.54 10.68M18.54 10.68L19.66 10.27M18.54 10.68L19.31 11.60M18.06 8.50L18.68 6.18M18.68 6.18L18.27 5.05M18.68 6.18L19.60 5.41M18.06 8.50L20.38 9.12M20.38 9.12L21.51 8.71M20.38 9.12L21.15 10.04M21.09 6.75L20.29 8.14M21.09 6.75L19.49 6.75M12.00 12.00L21.09 17.25M15.64 14.10L18.54 13.32M18.54 13.32L19.31 12.40M18.54 13.32L19.66 13.73M15.64 14.10L16.41 17.00M16.41 17.00L17.33 17.77M16.41 17.00L16.00 18.13M18.06 15.50L20.38 14.88M20.38 14.88L21.15 13.96M20.38 14.88L21.51 15.29M18.06 15.50L18.68 17.82M18.68 17.82L19.60 18.59M18.68 17.82L18.27 18.95M21.09 17.25L19.49 17.25M21.09 17.25L20.29 15.86M12.00 12.00L12.00 22.50M12.00 16.20L14.12 18.32M14.12 18.32L15.30 18.53M14.12 18.32L14.33 19.50M12.00 16.20L9.88 18.32M9.88 18.32L9.67 19.50M9.88 18.32L8.70 18.53M12.00 19.00L13.70 20.70M13.70 20.70L14.88 20.91M13.70 20.70L13.91 21.88M12.00 19.00L10.30 20.70M10.30 20.70L10.09 21.88M10.30 20.70L9.12 20.91M12.00 22.50L11.20 21.11M12.00 22.50L12.80 21.11M12.00 12.00L2.91 17.25M8.36 14.10L7.59 17.00M7.59 17.00L8.00 18.13M7.59 17.00L6.67 17.77M8.36 14.10L5.46 13.32M5.46 13.32L4.34 13.73M5.46 13.32L4.69 12.40M5.94 15.50L5.32 17.82M5.32 17.82L5.73 18.95M5.32 17.82L4.40 18.59M5.94 15.50L3.62 14.88M3.62 14.88L2.49 15.29M3.62 14.88L2.85 13.96M2.91 17.25L3.71 15.86M2.91 17.25L4.51 17.25M12.00 12.00L2.91 6.75M8.36 9.90L5.46 10.68M5.46 10.68L4.69 11.60M5.46 10.68L4.34 10.27M8.36 9.90L7.59 7.00M7.59 7.00L6.67 6.23M7.59 7.00L8.00 5.87M5.94 8.50L3.62 9.12M3.62 9.12L2.85 10.04M3.62 9.12L2.49 8.71M5.94 8.50L5.32 6.18M5.32 6.18L4.40 5.41M5.32 6.18L5.73 5.05M2.91 6.75L4.51 6.75M2.91 6.75L3.71 8.14"/></svg></span></span><span class="l">h</span><span class="l">a</span><span class="l">r</span><br><span class="l">A</span><span class="l">y</span><span class="l">u</span><span class="l">b</span></h1>
+        <h1 class="reveal d1">Izdihar<br>Ayub</h1>
         
       </div>
       <p class="role reveal d2">Aspiring architect driven by thoughtful design and community-focused spaces.</p>
@@ -408,10 +410,10 @@
 <script>
 (function () {
   const h1 = document.querySelector('.hero h1');
-  const dot = h1 && h1.querySelector('.dot');
+  const dot = h1;
   if (!h1 || !dot || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   let timer = null;
-  h1.addEventListener('mouseenter', () => {
+  const startSnow = () => {
     const r = dot.getBoundingClientRect();
     const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
     let step = 0;
@@ -424,7 +426,12 @@
       for (let k = 0; k < 2; k++) {
         const f = document.createElement('span');
         f.className = 'trail-flake';
-        const size = 2 + Math.random() * 2.5;
+        const star = Math.random() < 0.2;
+        if (star) {
+          f.classList.add('trail-star');
+          f.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>';
+        }
+        const size = star ? 9 + Math.random() * 5 : 2 + Math.random() * 2.5;
         f.style.width = f.style.height = size + 'px';
         f.style.left = (Math.random() * innerWidth) + 'px';
         f.style.top = (Math.random() * innerHeight * 0.45 - 20) + 'px';
@@ -435,7 +442,9 @@
       }
       if (step >= steps) clearInterval(timer);
     }, 100);
-  });
+  };
+  h1.addEventListener('mouseenter', startSnow);
+  window.addEventListener('load', () => setTimeout(startSnow, 600));
 })();
 </script>
 </body>
